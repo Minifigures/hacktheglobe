@@ -102,3 +102,7 @@ supabase/.temp
 *.tmp
 *.temp
 .claude/
+
+# Keys and certificates
+*.pem
+*.key
