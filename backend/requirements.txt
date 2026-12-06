@@ -1,10 +1,10 @@
-fastapi==0.115.6
+fastapi==0.164.0
 uvicorn[standard]==0.34.0
 python-dotenv==1.2.2
 supabase==2.11.0
-langgraph==0.2.60
-langchain-google-genai==2.0.7
-langchain-core==0.3.85
-pydantic==2.10.3
+langgraph==1.2.22
+langchain-google-genai==4.5.1
+langchain-core==1.8.4
+pydantic==2.14.4
 httpx==0.28.1
 certifi>=2026.10.23
