@@ -1,2 +1,2 @@
-supabase==2.11.0
+supabase==2.34.1
 python-dotenv==1.2.2
